@@ -21,7 +21,7 @@ class NewsFeedCard extends StatelessWidget {
     required this.numOfLikes,
     required this.date,
     this.hasImage = false,
-    this.imagePath = 'assets/images/post1.jpeg', // .jpeg to match your file
+    this.imagePath = 'assets/images/post1.jpeg',
     this.profileImagePath,
   });
 
