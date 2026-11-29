@@ -1,4 +1,3 @@
-import '../constants.dart';
 import 'package:flutter/material.dart';
 import '../widgets/newsfeed_card.dart';
 
@@ -16,7 +15,7 @@ class NewsFeedScreen extends StatelessWidget {
           numOfLikes: 87,
           hasImage: true,
           imagePath: 'assets/images/post2.jpg',
-          profileImagePath: 'assets/images/dp.jpg',
+          profileImagePath: 'assets/images/dp.png',
           date: 'November 24',
         ),
         NewsFeedCard(
@@ -38,22 +37,25 @@ class NewsFeedScreen extends StatelessWidget {
         ),
         NewsFeedCard(
           userName: 'Vice',
-          postContent: 'my world is falling apart, but i still have to show up, and that's my why',
+          postContent:
+              "my world is falling apart, but i still have to show up, and that's my why",
           numOfLikes: 150,
           date: 'November 15',
           profileImagePath: 'assets/images/profile3.png',
         ),
         NewsFeedCard(
           userName: 'Victoria Sterling',
-          postContent: 'When Prrices Dropped 10,000x, I'll become the richest woman alive!',
+          postContent:
+              "When Prrices Dropped 10,000x, I'll become the richest woman alive!",
           numOfLikes: 300,
           profileImagePath: 'assets/images/profile4.png',
-          date: 'December 4,
+          date: 'December 4',
         ),
         NewsFeedCard(
           userName: 'Gehlee Dangca',
-          postContent: 'I just released my new song called Closer. Thank you for supporting me!',
-          numOfLikes: 999
+          postContent:
+              'I just released my new song called Closer. Thank you for supporting me!',
+          numOfLikes: 999,
           hasImage: true,
           imagePath: 'assets/images/post3.png',
           profileImagePath: 'assets/images/profile5.png',
@@ -67,15 +69,15 @@ class NewsFeedScreen extends StatelessWidget {
           date: 'December 1',
         ),
         NewsFeedCard(
-          userName: 'Jeo Ong'
+          userName: 'Jeo Ong',
           postContent: 'We are ONG Fam, Be one of Us!',
           numOfLikes: 390,
           hasImage: true,
           imagePath: 'assets/images/post4.png',
           profileImagePath: 'assets/images/profile7.png',
-          date: 'November 20,
+          date: 'November 20',
         ),
-                NewsFeedCard(
+        NewsFeedCard(
           userName: 'Ariana Grande',
           postContent: 'thank u for all the love! sending hugs to everyone.',
           numOfLikes: 1200,
@@ -101,7 +103,7 @@ class NewsFeedScreen extends StatelessWidget {
           date: 'December 7',
         ),
         NewsFeedCard(
-          userName: 'Krissa ',
+          userName: 'Krissa',
           postContent: 'I miss my, girl!',
           numOfLikes: 320,
           profileImagePath: 'assets/images/profile4.png',
@@ -118,14 +120,16 @@ class NewsFeedScreen extends StatelessWidget {
         ),
         NewsFeedCard(
           userName: 'Merilyn Lapira',
-          postContent: 'Kamusta ka naman? lab ba ka niya? dili man tarantadoooo',
+          postContent:
+              'Kamusta ka naman? lab ba ka niya? dili man tarantadoooo',
           numOfLikes: 670,
           profileImagePath: 'assets/images/profile6.png',
           date: 'December 10',
         ),
         NewsFeedCard(
           userName: 'Paraluman',
-          postContent: 'suggest pwedeng gawin ngayong bakasyon except mag advanced study, 'di counted 'yon.',
+          postContent:
+              "suggest pwedeng gawin ngayong bakasyon except mag advanced study, 'di counted 'yon.",
           numOfLikes: 1500,
           hasImage: true,
           profileImagePath: 'assets/images/profile7.png',
@@ -149,7 +153,8 @@ class NewsFeedScreen extends StatelessWidget {
         ),
         NewsFeedCard(
           userName: 'Casey Cuenca',
-          postContent: 'There's something about her that I can't quite put into words.',
+          postContent:
+              "There's something about her that I can't quite put into words.",
           numOfLikes: 560,
           profileImagePath: 'assets/images/profile10.png',
           date: 'December 14',
@@ -187,7 +192,8 @@ class NewsFeedScreen extends StatelessWidget {
         ),
         NewsFeedCard(
           userName: 'Hiraya Manawari',
-          postContent: 'keep creating. one day, all of your hard work will pay off. ',
+          postContent:
+              'keep creating. one day, all of your hard work will pay off. ',
           numOfLikes: 1900,
           hasImage: true,
           imagePath: 'assets/images/post12.png',
@@ -227,12 +233,12 @@ class NewsFeedScreen extends StatelessWidget {
         ),
         NewsFeedCard(
           userName: 'Maris Racal',
-          postContent: 'Merry Christmas in advance, everyone! Enjoy the holidays!',
+          postContent:
+              'Merry Christmas in advance, everyone! Enjoy the holidays!',
           numOfLikes: 730,
           profileImagePath: 'assets/images/profile20.png',
           date: 'December 24',
         ),
-
       ],
     );
   }
