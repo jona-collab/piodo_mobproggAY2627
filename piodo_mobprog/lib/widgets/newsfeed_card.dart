@@ -36,7 +36,6 @@ class NewsFeedCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // User Profile
             Row(
               children: [
                 CircleAvatar(
@@ -81,10 +80,8 @@ class NewsFeedCard extends StatelessWidget {
 
             SizedBox(height: 15.h),
 
-            // Post Content
             CustomText(text: postContent, fontSize: 14.sp, color: Colors.black),
 
-            // Actual Post Image (only shown when hasImage is true)
             if (hasImage && imagePath != null) ...[
               SizedBox(height: 10.h),
               ClipRRect(
@@ -133,7 +130,7 @@ class NewsFeedCard extends StatelessWidget {
 
             SizedBox(height: 5.h),
 
-            const CommentInput(avatarPath: 'assets/images/dp.jpg'),
+            const CommentInput(avatarPath: 'assets/images/dp.png'),
 
             SizedBox(height: 10.h),
 

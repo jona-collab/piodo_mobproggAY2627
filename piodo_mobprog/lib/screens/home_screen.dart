@@ -18,11 +18,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   final PageController _pageController = PageController();
 
-  final List<String> _appBarTitles = [
-    'Chika Minute',
-    'Notifications',
-    'Profile',
-  ];
+  final List<String> _appBarTitles = ['Hive', 'Notifications', 'Profile'];
 
   @override
   Widget build(BuildContext context) {

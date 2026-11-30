@@ -12,14 +12,16 @@ class CommentInput extends StatelessWidget {
     return Row(
       children: [
         CircleAvatar(
-          radius: 15.r,
+          radius: 18.r,
           backgroundColor: Colors.grey.shade200,
           backgroundImage: avatarPath != null ? AssetImage(avatarPath!) : null,
           child: avatarPath == null
-              ? Icon(Icons.person, size: 18.sp, color: Colors.black87)
+              ? Icon(Icons.person, size: 20.sp, color: Colors.black87)
               : null,
         ),
+
         SizedBox(width: 10.w),
+
         Expanded(
           child: Container(
             padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 10.h),

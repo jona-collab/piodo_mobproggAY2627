@@ -131,7 +131,6 @@ class NewsFeedScreen extends StatelessWidget {
           postContent:
               "suggest pwedeng gawin ngayong bakasyon except mag advanced study, 'di counted 'yon.",
           numOfLikes: 1500,
-          hasImage: true,
           profileImagePath: 'assets/images/profile7.png',
           date: 'December 11',
         ),
@@ -163,7 +162,6 @@ class NewsFeedScreen extends StatelessWidget {
           userName: 'Mimiyuuuh',
           postContent: 'Mga mhie, remember that you are doing great!',
           numOfLikes: 980,
-          hasImage: true,
           profileImagePath: 'assets/images/profile11.png',
           date: 'December 15',
         ),
@@ -227,7 +225,6 @@ class NewsFeedScreen extends StatelessWidget {
           userName: 'Monique Kyrah',
           postContent: 'Thank you for always supporting me!',
           numOfLikes: 5200,
-          hasImage: true,
           profileImagePath: 'assets/images/profile19.png',
           date: 'December 23',
         ),
