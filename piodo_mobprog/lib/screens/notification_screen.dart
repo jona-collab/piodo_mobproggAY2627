@@ -13,7 +13,7 @@ class NotificationScreen extends StatelessWidget {
     {
       'name': 'Andrea Aquino',
       'post': 'Liked your post',
-      'description': 'Andrea your recent update.',
+      'description': 'Andrea liked your recent update.',
     },
     {
       'name': 'Krissa Malbataan',
